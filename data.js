@@ -99,7 +99,7 @@
         { id: 'DR-01', area: 'DR', core: true, type: 'freq', text: '낮에도 입이 마르거나 침이 끈적합니까?' },
         { id: 'DR-02', area: 'DR', type: 'single', text: '물을 하루에 몇 잔 드십니까? (종이컵 기준)',
           options: ['4잔 미만', '4~6잔', '7잔 이상'], hit: [0] },
-        { id: 'DR-03', area: 'DR', type: 'yn', text: '지금 꾸준히 드시는 약이 있습니까?' }
+        { id: 'DR-03', area: 'DR', type: 'single', text: '지금 꾸준히 드시는 약이 있습니까?', options: ['예', '아니오'], hit: [0] }
       ]
     },
     {
